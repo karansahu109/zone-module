@@ -189,7 +189,7 @@ export function MapView() {
           mapContainerRef.current,
 
         style:
-          "https://api.maptiler.com/maps/streets-v2/style.json" +
+          "https://api.maptiler.com/maps/hybrid-v4/style.json" +
           `?key=${mapTilerKey}`,
 
         center: [
